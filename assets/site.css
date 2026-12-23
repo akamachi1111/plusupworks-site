@@ -182,7 +182,8 @@ footer nav a { color: var(--sub); text-decoration: none; margin: 0 8px; white-sp
 .camp-rib { display: flex; width: fit-content; align-items: center; gap: 10px; margin: 4px 0 14px; padding: 7px 14px 7px 7px; border-radius: 999px;
   background: rgba(230,193,90,.16); border: 1px solid rgba(230,193,90,.55); color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; }
 .camp-rib b { background: var(--gold); color: var(--green-1); border-radius: 999px; padding: 3px 10px; font-size: 12.5px; }
-.camp-rib-n { margin: -8px 0 14px 4px; font-size: 12px; color: rgba(255,255,255,.72); }
+.camp-rib-n { margin: -8px 0 14px 4px; font-size: 13px; color: #fff; }
+.camp-rib-n b { color: var(--gold); }
 .camp { position: relative; text-align: center; margin: 0 0 18px; padding: 26px 20px 24px; border-radius: 20px; overflow: hidden;
   background: linear-gradient(135deg, var(--green-1), var(--green-2)); color: #fff; box-shadow: var(--shadow); border: 2px solid var(--gold); }
 .camp p { margin: 0; }
